@@ -1,0 +1,19 @@
+# Raw motion-capture dataset files (excluded due to size)
+*.mat
+*.npy
+*.npz
+*.zip
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
